@@ -18,7 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v4.2.2
       - name: Set up Python
-        uses: greenbone/actions/poetry@c28cd1740972049d898f7ea2cdd871a94bd9bd77 #v3.36.24
+        uses: greenbone/actions/poetry@c4d699b2609de8ca3c95b8b13f1744d3f401f3e7 #v3.36.26
         with:
           python-version: "3.11"
           install-dependencies: "false"
